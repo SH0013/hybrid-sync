@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-sync"
+version = "0.2.0"
+description = "Build one synced movie file from two releases of the same film: picture from one, audio and subtitles from the other."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "hybrid-sync contributors" }]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24"]
+keywords = ["ffmpeg", "audio-sync", "lip-sync", "video", "subtitles", "hybrid", "remux"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Topic :: Multimedia :: Video :: Conversion",
+    "Topic :: Multimedia :: Sound/Audio :: Conversion",
+]
+
+[project.optional-dependencies]
+restore = ["opencv-python>=4.8"]
+speech = ["faster-whisper>=1.2,<2"]
+
+[project.scripts]
+hybridsync = "hybridsync.__main__:main"
+
+[tool.setuptools]
+packages = ["hybridsync"]
+
+[tool.setuptools.package-data]
+hybridsync = ["*.ps1"]

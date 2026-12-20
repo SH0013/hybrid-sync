@@ -1,0 +1,3 @@
+numpy>=1.24
+# only needed for the experimental restoration commands (repair / dust / ref-*)
+opencv-python>=4.8

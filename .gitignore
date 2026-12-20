@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Media and intermediates: never commit films, tracks or subtitles
+*.mkv
+*.mp4
+*.m2ts
+*.ts
+*.vob
+*.avi
+*.eac3
+*.ac3
+*.dts
+*.thd
+*.flac
+*.wav
+*.m4a
+*.srt
+*.ass
+*.sup
+*.sub
+*.idx
+*.npz
+*.npy
+
+# Project folders created by the tool
+*_hybrid/
+reports/
+work/
+hybridsync_work/
+# agent scratch must never live in the repo (RULES.md section 1); keep stray output out of git
+jobs/
+scratch/
+*.f32
+*.u8
+*.pcm
+project.toml
+cover.jpg
+cover.png
+
+# Secrets and local tooling
+*cookies*.txt
+.env
+*.log
+.claude/
+.vscode/
+.idea/
